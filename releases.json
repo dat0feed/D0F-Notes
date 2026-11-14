@@ -2,6 +2,20 @@
     "schema":  1,
     "releases":  [
                      {
+                         "version":  "0.0.3",
+                         "name":  "Dựng hình Vật Lý mạnh hơn, thanh bút gọn, viết mượt hơn",
+                         "notes":  "Dựng hình học đầy đủ (VIP), mỗi bút một thanh riêng 6 màu, viết và kéo trang mượt hơn, logo mới.\n\nVIP: Thêm hyperbol, hình quạt, cung, elip, đa giác đều tới 36 cạnh và đủ loại tam giác, tứ giác.\nVIP: Điểm có tên, tự chấm điểm khi vẽ hình, chấm điểm cho hình đã vẽ, định dạng tên điểm.\nVIP: Dựng đường cao, chia đoạn, giao điểm, đường tròn nội/ngoại tiếp; kéo một điểm thì cả hình đi theo.\nVIP: Điểm bám, điểm chung, bản lề giữa các hình; hiện trục, hiện tâm.\nVIP: Ảnh chèn giữ nguyên bản gốc (gói Miễn phí được nén cho nhẹ).\nMới: Vẽ hình bằng hai điểm hoặc nhiều điểm; vùng tô và mũi tên bám theo hình.\nMới: Nét đứt, nét chấm và tô màu vùng kín.\nMới: Cắt (xén) ảnh, chèn file vào bản viết.\nMới: Danh mục ký hiệu và mẫu công thức, ngoặc tự giãn; font viết tay cho khung chữ.\nMới: Mỗi bút có thanh riêng với 6 màu, chỉnh cỡ nét ngay trên thanh; menu Hình có hình minh hoạ.\nMới: Tẩy theo điểm dùng được cho nét mượt.\nMới: Lực nhấn giả lập khi viết bằng chuột hoặc bàn di.\nMới: Logo mới.\nMới: Trang Phiên bản tóm gọn từng bản, bấm Chi tiết để xem đủ.\nSửa: Viết, zoom, kéo trang và kéo hình mượt hơn trên máy tính bảng.\nSửa: Bảng chọn màu, cỡ nét đóng ngay khi chạm bút ra ngoài; chạm ngoài tờ giấy huỷ hình đang vẽ dở.\nSửa: Khoanh chọn vòng kín không còn bị hiểu nhầm là chạm.\nSửa: Co cả cụm hình khi bật bám lưới không còn lệch đỉnh.",
+                         "date":  "2026-11-14",
+                         "open":  false,
+                         "windows":  true,
+                         "android":  {
+                                         "version_code":  3,
+                                         "url":  "https://github.com/dat0feed/D0F-Notes/releases/download/v0.0.3/D0F-Notes_0.0.3_arm64.apk",
+                                         "sha256":  "ca4446adbb0da3ea5ec1a885db09b5052d17a1d2c259a6ee957f4d3323d9974f",
+                                         "size":  18115003
+                                     }
+                     },
+                     {
                          "version":  "0.0.2",
                          "name":  "Ra mắt D0F Notes: viết tay mượt, ghim đề, vẽ hình Vật Lý và cập nhật trong app",
                          "notes":  "Bản đầu tiên trên GitHub. Từ nay app tự báo và tự cập nhật bản mới.\n- Viết tay mượt bằng bút: bút bi, bút máy, bút lông, bút dạ quang, có lực nhấn; nét tạm tự mờ để giảng bài.\n- Ghim đề: chia đôi màn hình, giữ đề đứng yên ở trên, viết lời giải ở dưới.\n- Vẽ hình Vật Lý: mạch điện, dụng cụ thí nghiệm, hình cơ học, hệ trục và đồ thị, chèn thẳng vào bài (VIP).\n- Khung chữ có công thức toán; kiểu Chuẩn hoá tự dàn câu hỏi và đáp án (VIP).\n- Mở PDF để viết lên, xuất bản viết ra PDF.\n- Chọn, kéo, co giãn, xoay và lật nét viết, ảnh; chèn nhiều ảnh một lúc (VIP).\n- Giấy 4 ô ly, kẻ ngang, ô vuông, chấm, giấy tự tạo hoặc ảnh làm giấy; tiêu đề trang và số trang.\n- Sao lưu lên Google Drive và Thùng rác (VIP).\n- Tuỳ chỉnh thanh công cụ, phím tắt, con trỏ bút, âm thanh khi viết.\n- Dùng trên Windows và máy tính bảng Android.\nĐang dùng file .exe cũ: chạy bộ cài D0F-Notes_0.0.2_x64-setup.exe, bản viết và cài đặt vẫn còn nguyên.",
