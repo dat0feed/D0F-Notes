@@ -2,6 +2,20 @@
     "schema":  1,
     "releases":  [
                      {
+                         "version":  "0.0.7",
+                         "name":  "Gõ công thức kiểu MathType, thư viện hình vẽ, tệp nhẹ hơn",
+                         "notes":  "Mới: Gõ công thức trực quan kiểu MathType, có phím tắt và bảng ký hiệu theo sách giáo khoa.\nMới: Thư viện hình vẽ ngay trong Tài liệu; vẽ hình Vật lý trực tiếp trên trang.\nMới: Tìm ghi chú theo tên trong Tài liệu.\nMới: Thanh thuộc tính đầy đủ cho đối tượng, khoá từng đối tượng.\nMới: Tệp ghi chú nhẹ hơn nhiều (Nén tệp trong Cài đặt).\nMới: Thông báo từ dat0feed.com khi mở app.\nMới: Bản Windows trên GitHub có nhãn BETA; bản chính thức ở Microsoft Store.\nSửa: Nét bút mượt hơn khi viết nhanh, không còn nhảy nét.\nSửa: Gõ Unikey trong ô công thức không mất chữ.\nSửa: Hút căn đối tượng không còn giật khi kéo; nét đứt không còn chấm thừa.\nSửa: Dòng trống trong khung chữ giữ chiều cao; chữ khi sửa và khi xong khớp nhau.",
+                         "date":  "2026-12-03",
+                         "open":  false,
+                         "windows":  true,
+                         "android":  {
+                                         "version_code":  7,
+                                         "url":  "https://github.com/dat0feed/D0F-Notes/releases/download/v0.0.7/D0F-Notes_0.0.7_arm64.apk",
+                                         "sha256":  "f16fb382ccd5bb71b5af2f7cd9d7f3ccc946edbe5d8f38cdbbd35722edf10c21",
+                                         "size":  18676611
+                                     }
+                     },
+                     {
                          "version":  "0.0.3",
                          "name":  "Dựng hình Vật Lý mạnh hơn, thanh bút gọn, viết mượt hơn",
                          "notes":  "Dựng hình học đầy đủ (VIP), mỗi bút một thanh riêng 6 màu, viết và kéo trang mượt hơn, logo mới.\n\nVIP: Thêm hyperbol, hình quạt, cung, elip, đa giác đều tới 36 cạnh và đủ loại tam giác, tứ giác.\nVIP: Điểm có tên, tự chấm điểm khi vẽ hình, chấm điểm cho hình đã vẽ, định dạng tên điểm.\nVIP: Dựng đường cao, chia đoạn, giao điểm, đường tròn nội/ngoại tiếp; kéo một điểm thì cả hình đi theo.\nVIP: Điểm bám, điểm chung, bản lề giữa các hình; hiện trục, hiện tâm.\nVIP: Ảnh chèn giữ nguyên bản gốc (gói Miễn phí được nén cho nhẹ).\nMới: Vẽ hình bằng hai điểm hoặc nhiều điểm; vùng tô và mũi tên bám theo hình.\nMới: Nét đứt, nét chấm và tô màu vùng kín.\nMới: Cắt (xén) ảnh, chèn file vào bản viết.\nMới: Danh mục ký hiệu và mẫu công thức, ngoặc tự giãn; font viết tay cho khung chữ.\nMới: Mỗi bút có thanh riêng với 6 màu, chỉnh cỡ nét ngay trên thanh; menu Hình có hình minh hoạ.\nMới: Tẩy theo điểm dùng được cho nét mượt.\nMới: Lực nhấn giả lập khi viết bằng chuột hoặc bàn di.\nMới: Logo mới.\nMới: Trang Phiên bản tóm gọn từng bản, bấm Chi tiết để xem đủ.\nSửa: Viết, zoom, kéo trang và kéo hình mượt hơn trên máy tính bảng.\nSửa: Bảng chọn màu, cỡ nét đóng ngay khi chạm bút ra ngoài; chạm ngoài tờ giấy huỷ hình đang vẽ dở.\nSửa: Khoanh chọn vòng kín không còn bị hiểu nhầm là chạm.\nSửa: Co cả cụm hình khi bật bám lưới không còn lệch đỉnh.",
